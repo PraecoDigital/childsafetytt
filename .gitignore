@@ -9,3 +9,5 @@ web/.env*
 web/.vercel
 web/npm-debug.log*
 web/*.tsbuildinfo
+.vercel
+.env*.local
