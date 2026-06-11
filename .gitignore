@@ -1,0 +1,11 @@
+.DS_Store
+
+# Next.js app (web/)
+web/node_modules/
+web/.next/
+web/out/
+web/build/
+web/.env*
+web/.vercel
+web/npm-debug.log*
+web/*.tsbuildinfo

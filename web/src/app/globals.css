@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-ink: #1c2430;
+  --color-ink-soft: #4b5563;
+  --color-teal-deep: #0e5e63;
+  --color-teal-mid: #157a80;
+  --color-paper: #f7f8f7;
+  --color-line: #e3e7e6;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
